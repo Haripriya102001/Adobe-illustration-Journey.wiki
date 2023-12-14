@@ -1,0 +1,6 @@
+ ![pen-logo-design-1](https://github.com/Haripriya102001/Adobe-illustration-Journey/assets/107495624/ebbb7719-3c84-4561-b3c1-a56d4abb96a6)
+ I've just recreated my first logo inspired by the iconic Coca-Cola design using Adobe Illustrator! 🚀 Let me take you through my process and the valuable lessons I've learned. 🎓
+🖋️Using the Pen tool, I sketched the Coca-Cola script. Each letter posed a unique challenge in mastering the art of typography. Anchors points became my allies in achieving those smooth curves.
+## 🌟 Concluding Remarks
+Re-creating the Coca-Cola logo has provided us with valuable insights. The creative and learning journey was well worth it, even though my version might not be as good as the original! 💡
+🌈As I celebrate my first logo recreation, I'm eager to continue the journey. Exploring color variations, experimenting with other iconic logos, and adding my creative twists are all on the horizon. Join me as I navigate the exciting world of graphic design, one logo at a time! 🚀
